@@ -9,7 +9,7 @@ static const char *help =
 "This program is distributed in the hope that it will be useful,\n"
 "but WITHOUT ANY WARRANTY; without even the implied warranty of\n"
 "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the\n"
-"GNU General Public License for more details.\n"
+"GNU General Public License (Version 3) for more details.\n"
 "\n"
 "Syntax: %s [option]\n" // Make SURE to put the %s expansion wherever this is used
 "\n"
@@ -17,7 +17,7 @@ static const char *help =
 "	help	Display this help and exit\n"
 "	eff	Print the Electronic Frontier Foundation logo and exit\n"
 "	kde	Print the KDE logo and exit\n"
-"	lfdn	Print the Linux Foundation logo and exit"; // If expanded, add \n
+"	lfdn	Print the Linux Foundation logo and exit\n"; 
 
 static void printhelp(const char *progname) {
 	printf(help, progname);
