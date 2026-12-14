@@ -2,7 +2,7 @@
 
 #include "logodb.h"
 
-char *eff =
+const char *eff =
 "\033[31m" // Coloring line, no \n needed
 "##### Electronic ##### #####\n"
 "##    Frontier   ##    ##\n"
@@ -10,7 +10,7 @@ char *eff =
 "##               ##    ##\n"
 "#####            ##    ##\033[0m\n";
 
-char *kde =
+const char *kde =
 "\033[36m"
 "          ####    ####\n"     
 "          ####  #####\n"
@@ -23,7 +23,7 @@ char *kde =
 "    #### ###### ####\n"     
 "          ####\033[0m\n";
            
-char *lfdn=
+const char *lfdn=
 "\033[34m"
 " #########################     ──┬── ╷  ╷ ┌──\n"
 " #########################       │   ├──┤ ├──\n"
