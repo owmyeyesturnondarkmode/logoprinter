@@ -27,7 +27,8 @@ static void printhelp(const char *progname) {
 int main(int argc, char *argv[]) {
 	int provargc = argc - 1;
 	if (argc != 2) {
-		printf("Error: Exactly 1 argument is required, but %d were provided. (Use '%s help' for help)", provargc, argv[0]);
+		printf("Error: Exactly 1 argument is required, but %d were provided.\n", provargc);
+		printhelp(argv[0]);
 		return 1;
 	}
 	if (strcmp(argv[1], "help") == 0) {
@@ -43,7 +44,7 @@ int main(int argc, char *argv[]) {
 		printf("%s", lfdn);
 		return 0;
 	} else {
-		printf("Error: Unrecognised option: %s", argv[1]);
+		printf("Error: Unrecognised option: %s\n", argv[1]);
 		printhelp(argv[0]);
 		return 1;
 	}
