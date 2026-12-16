@@ -3,8 +3,8 @@
 #ifndef VARS_H
 #define VARS_H
 
-extern char *eff;
-extern char *kde;
-extern char *lfdn;
+const extern char *eff;
+const extern char *kde;
+const extern char *lfdn;
 
 #endif
