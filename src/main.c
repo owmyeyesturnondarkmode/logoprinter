@@ -15,9 +15,10 @@ static const char *help =
 "\n"
 "Options:\n"
 "	help	Display this help and exit\n"
-"	eff	Print the Electronic Frontier Foundation logo and exit\n"
-"	kde	Print the KDE logo and exit\n"
-"	lfdn	Print the Linux Foundation logo and exit\n"; 
+"	eff		Print the Electronic Frontier Foundation logo and exit\n"
+"	kde		Print the KDE logo and exit\n"
+"	lfdn	Print the Linux Foundation logo and exit\n"
+"	ubuntu	Print the ubuntu logo and exit\n"; 
 
 static void printhelp(const char *progname) {
 	printf(help, progname);
