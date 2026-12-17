@@ -14,11 +14,13 @@ static const char *help =
 "Syntax: %s [option]\n" // Make SURE to put the %s expansion wherever this is used
 "\n"
 "Options:\n"
-"	help	Display this help and exit\n"
-"	eff		Print the Electronic Frontier Foundation logo and exit\n"
-"	kde		Print the KDE logo and exit\n"
-"	lfdn	Print the Linux Foundation logo and exit\n"
-"	ubuntu	Print the ubuntu logo and exit\n"; 
+"	OPTION	LINES	DESCRIPTION"
+"	help			Dissplay this help and exit\n"
+"	eff		5		Print the Electronic Frontier Foundation logo and exit\n"
+"	kde		10		Print the KDE logo and exit\n"
+"	lfdn	11		Print the Linux Foundation logo and exit\n"
+"	ubuntu	21		Print the ubuntu logo and exit\n"
+"	debian 	13		Print the debian logo and exit\n";
 
 static void printhelp(const char *progname) {
 	printf(help, progname);
@@ -47,6 +49,8 @@ int main(int argc, char *argv[]) {
 	} else if (strcmp(argv[1], "ubuntu") == 0) {
 		printf("%s", ubuntu);
 		return 0;
+	} else if (strcmp(argv[1], "debian") == 0) {
+		printf("%s", debian);
 	} else {
 		printf("Error: Unrecognised option: %s\n", argv[1]);
 		printhelp(argv[0]);

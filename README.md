@@ -20,7 +20,7 @@ make clean
 
 - [ ] Add distro logos
     - [x] Ubuntu
-    - [ ] Debian
+    - [x] Debian
     - [ ] Linux Mint
     - [ ] Arch
     - [ ] Kali
