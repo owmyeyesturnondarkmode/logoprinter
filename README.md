@@ -40,3 +40,9 @@ To be updated, see Todo
 - Electronic frontier foundation
 - KDE
 - Linux Foundation
+
+## Extra Notes & Such
+
+### ASCII Art Making
+How I made the ASCII art logos, was with `jp2a`
+and then touched up by hand.
