@@ -19,7 +19,7 @@ make clean
 ## Todo
 
 - [ ] Add distro logos
-    - [ ] Ubuntu
+    - [x] Ubuntu
     - [ ] Debian
     - [ ] Linux Mint
     - [ ] Arch
