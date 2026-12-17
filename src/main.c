@@ -43,6 +43,9 @@ int main(int argc, char *argv[]) {
 	} else if (strcmp(argv[1], "lfdn") == 0) {
 		printf("%s", lfdn);
 		return 0;
+	} else if (strcmp(argv[1], "ubuntu") == 0) {
+		printf("%s", ubuntu);
+		return 0;
 	} else {
 		printf("Error: Unrecognised option: %s\n", argv[1]);
 		printhelp(argv[0]);
